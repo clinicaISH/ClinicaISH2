@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica ISH - Odontologia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --gold: #b8860b; /* tom de dourado mais real */
+    }
+    .gold { color: var(--gold); }
+    .bg-gold { background-color: var(--gold); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Hero -->
+  <header class="bg-black text-white py-20 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <img src="https://img.icons8.com/ios/500/tooth.png" alt="tooth" class="w-full h-full object-cover">
+    </div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold gold">Clínica ISH</h1>
+      <p class="mt-4 text-xl max-w-2xl mx-auto">
+        Excelência em Odontologia para cuidar do seu sorriso com tecnologia, carinho e confiança.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#servicos" class="bg-gold text-black px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">Nossos Serviços</a>
+        <a href="#profissionais" class="bg-white text-black px-6 py-3 rounded-xl font-semibold hover:bg-gray-200 transition">Nossa Equipe</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center gold mb-12">Nossos Serviços</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/tooth.png" class="mx-auto mb-4" alt="tooth">
+          <h3 class="font-semibold text-xl mb-2">Clareamento Dental</h3>
+          <p>Sorriso mais branco e iluminado com técnicas modernas e seguras.</p>
+        </div>
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/dental-implant.png" class="mx-auto mb-4" alt="implant">
+          <h3 class="font-semibold text-xl mb-2">Implantes Dentários</h3>
+          <p>Devolvemos a confiança com implantes precisos, duradouros e confortáveis.</p>
+        </div>
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/dental-braces.png" class="mx-auto mb-4" alt="braces">
+          <h3 class="font-semibold text-xl mb-2">Aparelhos Invisíveis</h3>
+          <p>Tratamento ortodôntico moderno, discreto e eficiente para alinhar o sorriso.</p>
+        </div>
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/dental-crown.png" class="mx-auto mb-4" alt="crown">
+          <h3 class="font-semibold text-xl mb-2">Próteses Dentárias</h3>
+          <p>Funcionalidade e estética com próteses de alta qualidade.</p>
+        </div>
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/mouth.png" class="mx-auto mb-4" alt="mouth">
+          <h3 class="font-semibold text-xl mb-2">Harmonia Facial</h3>
+          <p>Tratamentos que mantêm a naturalidade do rosto, alinhando saúde e bem-estar.</p>
+        </div>
+        <div class="p-6 bg-gray-50 shadow-md rounded-2xl text-center hover:shadow-lg transition">
+          <img src="https://img.icons8.com/ios/100/dental-care.png" class="mx-auto mb-4" alt="care">
+          <h3 class="font-semibold text-xl mb-2">Canal Rotativo</h3>
+          <p>Técnica inovadora: tratamento rápido, sem dor e em apenas uma sessão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profissionais -->
+  <section id="profissionais" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center gold mb-12">Nossa Equipe</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-10">
+        <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Dentista" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-gold">
+          <h3 class="text-xl font-semibold">Dr. João Silva</h3>
+          <p class="text-gray-600">Implantodontia</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Dentista" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-gold">
+          <h3 class="text-xl font-semibold">Dra. Maria Oliveira</h3>
+          <p class="text-gray-600">Ortodontia</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Dentista" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-gold">
+          <h3 class="text-xl font-semibold">Dr. Pedro Souza</h3>
+          <p class="text-gray-600">Clínico Geral</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Dentista" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-gold">
+          <h3 class="text-xl font-semibold">Dra. Ana Lima</h3>
+          <p class="text-gray-600">Endodontia</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-20 bg-black text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <img src="https://img.icons8.com/ios/500/tooth.png" alt="tooth" class="w-full h-full object-cover">
+    </div>
+    <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+      <h2 class="text-4xl font-bold gold mb-6">Agende sua Consulta</h2>
+      <p class="mb-10">Entre em contato com a Clínica ISH e cuide do seu sorriso hoje mesmo.</p>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a href="https://wa.me/SEUNUMERO" target="_blank" class="bg-green-500 px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">WhatsApp</a>
+        <a href="https://www.instagram.com/SEUINSTAGRAM" target="_blank" class="bg-pink-500 px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">Instagram</a>
+        <a href="https://www.google.com/maps/place/SEULINKGOOGLE" target="_blank" class="bg-blue-500 px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">Avaliações Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 text-center py-6">
+    <p>© 2025 Clínica ISH - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
